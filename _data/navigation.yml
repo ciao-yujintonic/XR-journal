@@ -1,0 +1,7 @@
+main:
+  - title: "Lectures"
+    url: /lectures/
+  - title: "Labs"
+    url: /labs/
+  - title: "About"
+    url: /about/
