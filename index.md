@@ -14,3 +14,5 @@ This blog documents my coursework, experiments,
 and reflections on Extended Reality, focusing on
 human-computer interaction, immersive experiences,
 and human perception.
+
+This journal is part of the XR course at IP Paris.
