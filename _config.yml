@@ -1,0 +1,11 @@
+title: Yujin's XR Journal
+description: Experiments, research, and reflections on Extended Reality
+author: Yujin Hong
+theme: minima
+
+markdown: kramdown
+
+header_pages:
+  - about.md
+  - lectures.md
+  - labs.md
