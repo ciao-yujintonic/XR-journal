@@ -1,11 +1,17 @@
 title: Yujin's XR Journal
-description: Experiments, research, and reflections on Extended Reality
-author: Yujin Hong
-theme: minima
+description: Experiments and reflections on Extended Reality
+url: "https://ciao-yujintonic.github.io"
+baseurl: "/XR-journal"
+
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "air"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+
+author:
+  name: Yujin Hong
+  bio: "MSc Interaction, Graphics and Design · IP Paris"
 
 markdown: kramdown
-
-header_pages:
-  - about.md
-  - lectures.md
-  - labs.md
