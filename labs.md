@@ -1,7 +1,8 @@
 ---
-layout: single
+layout: category
 title: Labs
 permalink: /labs/
+taxonomy: labs
 ---
 
 ## Lab Assignments

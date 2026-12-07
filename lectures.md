@@ -1,7 +1,8 @@
 ---
-layout: single
+layout: category
 title: Lectures
 permalink: /lectures/
+taxonomy: lectures
 ---
 
 ## Lecture Assignments
