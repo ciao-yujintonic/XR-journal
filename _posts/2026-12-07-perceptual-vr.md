@@ -10,8 +10,6 @@ toc: true
 toc_sticky: true
 ---
 
-# Perceptual VR
-
 *Exploring human connection through multisensory experiences in VR*
 
 ## Introduction
@@ -41,6 +39,10 @@ The authors wanted to bring the natural experience of whispering into VR.
 
 ### How does it work?
 
+![Overview of the Whisper system]({{ '/assets/images/perceptual-vr/whisper-experience.png' | relative_url }})
+
+*Figure 1. Overview of the Whisper system, showing visual, auditory and tactile feedback. Source: Wang et al. (2025), Fig. 1.*
+
 The proposed system, called Whisper, allows users to select another person and speak with their normal voice.
 From the receiver's perspective, the sender's avatar comes closer and performs a whispering gesture. The voice is converted into a whisper, and a small fan attached to the VR headset creates airflow near the receiver's ear.
 The system combines three sensory modalities:
@@ -69,6 +71,11 @@ Whisper showed improvements in several aspects, including:
 - Social presence
 
 17 out of 24 participants preferred Whisper over the other methods.
+
+![Participant preference for Whisper]({{ '/assets/images/perceptual-vr/whisper-results.png' | relative_url }})
+
+*Figure 2. Participant preference for Whisper (17 out of 24 participants). Visualization based on Wang et al. (2025), Section 5.6.*
+
 However, some participants experienced difficulties understanding the converted voice, and some initially felt uncomfortable with the airflow or the avatar suddenly approaching them.
 I think the main contribution of this paper is that it brings back some of the social cues that are lost in digital communication, rather than just providing another way to exchange messages.
 
@@ -87,6 +94,10 @@ For example, when we see someone being touched on their arm, we can observe the 
 This paper investigates whether sharing such bodily sensations can change how we perceive and connect with others.
 
 ### How does it work?
+
+![Shared body sensations in social VR]({{ '/assets/images/perceptual-vr/shared-touch-experience.png' | relative_url }})
+
+*Figure 3. Examples of shared tactile sensations between a virtual agent and a participant. Source: Tao et al. (2024), Fig. 1.*
 
 In the experiment, participants observed a conversation between two virtual agents.
 Whenever one of the agents experienced touch, the participant received corresponding tactile feedback on their own body.
@@ -115,21 +126,29 @@ The results showed that participants:
 - Reported greater interpersonal closeness, which the authors used as a measure of empathy.
 - Moved closer to that agent after the conversation.
 
+![Effects of shared tactile sensations]({{ '/assets/images/perceptual-vr/shared-touch-results.png' | relative_url }})
+
+*Figure 4. Effects of shared touch on body illusion, interpersonal closeness and minimum interpersonal distance. Visualization based on Tao et al. (2024), Section 4.*
+
 Interestingly, sharing touch did not significantly increase social attraction or attention towards the agent.
 One limitation is that participants were observing pre-recorded conversations between virtual agents. We still do not know whether the same effects would happen during spontaneous conversations between real users.
 The main contribution of this paper is the introduction of a new form of social interaction that goes beyond what is normally possible in physical reality.
 
 ## Discussion - Sharing Messages vs. Sharing Experiences
 
+![Explicit and implicit communication in VR]({{ '/assets/images/perceptual-vr/comparison.png' | relative_url }})
+
+*Figure 5. Two approaches to human connection through multisensory experiences in VR. Conceptual comparison based on Wang et al. (2025) and Tao et al. (2024).*
+
 Although both papers use tactile feedback, they use it for different purposes.
 
-| | VR Whispering | I Feel You |
-|---|---|---|
-| Communication | Explicit | Implicit |
-| Non-visual senses | Hearing and touch | Touch |
-| Shared content | A private message | A bodily sensation |
-| Main purpose | Privacy and intimacy | Empathy and connectedness |
-| Approach | Restoring social cues | Augmenting social cues |
+|                   | VR Whispering         | I Feel You                |
+| ----------------- | --------------------- | ------------------------- |
+| Communication     | Explicit              | Implicit                  |
+| Non-visual senses | Hearing and touch     | Touch                     |
+| Shared content    | A private message     | A bodily sensation        |
+| Main purpose      | Privacy and intimacy  | Empathy and connectedness |
+| Approach          | Restoring social cues | Augmenting social cues    |
 
 In VR Whispering, touch supports the delivery of an intentional message. In I Feel You, touch itself becomes a medium for sharing an experience.
 The first paper tries to recreate something that already exists in real life, while the second paper explores an experience that is not normally possible.
